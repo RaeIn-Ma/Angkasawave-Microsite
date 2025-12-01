@@ -1,0 +1,59 @@
+/* style.css — gaya umum untuk semua halaman */
+* { box-sizing: border-box; margin:0; padding:0; font-family: Arial, sans-serif; }
+body { background:#fff; color:#0d1b3d; line-height:1.6; }
+
+/* NAVBAR */
+.navbar {
+  display:flex; justify-content:space-between; align-items:center;
+  padding:18px 28px; background:#083b8a; color:#fff;
+  position:sticky; top:0; z-index:50;
+}
+.navbar .logo { font-weight:700; font-size:1.05rem; }
+.navbar nav a {
+  color:#fff; text-decoration:none; margin-left:18px; font-weight:600;
+}
+.navbar nav a:hover { opacity:0.9; }
+
+/* HEADER (judul halaman) */
+.header {
+  text-align:center; padding:48px 20px; background:#083b8a; color:#fff;
+}
+.header h1 { font-size:2.2rem; margin-bottom:8px; }
+.header p { opacity:0.9; }
+.accent-line { width:70px; height:4px; background:#ffc400; margin:16px auto 0; border-radius:20px; }
+
+/* KONTEN UTAMA (2 kolom) */
+.container {
+  max-width:1180px; margin:40px auto; padding:0 20px;
+  display:grid; grid-template-columns:1fr 1fr; gap:36px;
+}
+.left h2, .right h2 { color:#083b8a; margin-bottom:14px; }
+.left p { text-align:justify; }
+
+/* KARTU NILAI */
+.cards { display:grid; grid-template-columns:1fr; gap:18px; }
+.card {
+  background:#fff; border-radius:12px; padding:18px; box-shadow:0 6px 14px rgba(0,0,0,0.08);
+  border-left:6px solid #ffc400;
+}
+.card h3 { color:#083b8a; margin-bottom:8px; }
+
+/* VISION BOX */
+.vision-box {
+  max-width:1000px; background:linear-gradient(120deg,#083b8a,#1a73e8);
+  padding:30px; margin:48px auto 80px; color:#fff; border-radius:14px;
+  box-shadow:0 8px 18px rgba(0,0,0,0.12);
+}
+
+/* FORM KONTAK SEDERHANA */
+.form-card { background:#fff; padding:18px; border-radius:10px; box-shadow:0 6px 12px rgba(0,0,0,0.08); }
+.form-card input, .form-card textarea { width:100%; padding:10px; margin:8px 0 14px; border:1px solid #ddd; border-radius:6px; }
+
+/* FOOTER */
+.footer { text-align:center; padding:18px; background:#083b8a; color:#fff; margin-top:30px; }
+
+/* RESPONSIVE */
+@media (max-width:900px) {
+  .container { grid-template-columns:1fr; gap:24px; padding-top:10px; }
+  .header { padding:36px 12px; }
+}
